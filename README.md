@@ -31,26 +31,10 @@ FimDeAno/
 
 ## Configuração (Firebase)
 
-1. Crie um projeto no Firebase: https://console.firebase.google.com/
-2. Ative o Realtime Database (modo teste durante desenvolvimento)
-3. Adicione um app web e copie as configurações (apiKey, authDomain, databaseURL, etc.)
-4. Substitua as configurações no `index.html` na seção de Inicialização do Firebase
-
-Exemplo de configuração (substitua pelos seus valores):
-
-```html
-<script>
-  const firebaseConfig = {
-    apiKey: "SUA_API_KEY",
-    authDomain: "SEU_PROJETO.firebaseapp.com",
-    databaseURL: "https://SEU_PROJETO-default-rtdb.firebaseio.com",
-    projectId: "SEU_PROJETO",
-    storageBucket: "SEU_PROJETO.appspot.com",
-    messagingSenderId: "SEU_SENDER_ID",
-    appId: "SEU_APP_ID"
-  };
-</script>
-```
+1. Foi criado um projeto no Firebase: https://console.firebase.google.com/
+2. Ativei o Realtime Database (modo teste durante desenvolvimento)
+3. Adicionei um app web e copie as configurações (apiKey, authDomain, databaseURL, etc.)
+4. Substitui as configurações no `index.html` na seção de Inicialização do Firebase
 
 ## Execução local
 
@@ -73,7 +57,7 @@ Observação: Para testes locais sem Firebase, o projeto originalmente usava `lo
 
 ## Notas sobre comportamento de "troll" (customizações)
 
-- O projeto contém uma personalização que faz com que usuários específicos recebam mensagens especiais ao perder o jogo (para fins de brincadeira). Considere remover essa funcionalidade antes de mostrar no portfólio se desejar um projeto totalmente profissional.
+- O projeto contém uma personalização que faz com que usuários específicos recebam mensagens especiais ao perder o jogo (para fins de brincadeira). 
 
 ## Contribuições
 
